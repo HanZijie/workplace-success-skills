@@ -1,283 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1525" width="1200" height="1525" role="img" aria-label="Workplace Success Skills Case Study Comparison">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" width="1200" height="804" role="img" aria-label="Before vs After Workplace Success Skills Comparison">
 <defs>
-  <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+  <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#0F172A"/>
     <stop offset="100%" stop-color="#1E293B"/>
   </linearGradient>
-  <linearGradient id="afterBar" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#2563EB"/>
-    <stop offset="100%" stop-color="#0D9488"/>
+  <linearGradient id="afterWash" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#EFF6FF"/>
+    <stop offset="100%" stop-color="#F8FBFF"/>
   </linearGradient>
-  <linearGradient id="beforeBar" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#94A3B8"/>
-    <stop offset="100%" stop-color="#E11D48"/>
-  </linearGradient>
+  <clipPath id="clipLeft"><rect x="24" y="132" width="564.0" height="594" rx="14"/></clipPath>
+  <clipPath id="clipRight"><rect x="612.0" y="132" width="564.0" height="594" rx="14"/></clipPath>
 </defs>
-<rect x="0.5" y="0.5" width="1199" height="1524" rx="20" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-<rect x="28" y="24" width="1144" height="132" rx="16" fill="url(#heroGrad)"/><rect x="28" y="42" width="5" height="96" rx="2.5" fill="#38BDF8"/>
-<rect x="52.0" y="40.0" width="243" height="22" rx="11.0" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/><text x="173.5" y="54.7" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#38BDF8" text-anchor="middle">真实实战案例对比  ·  职场提问（QUERY）</text>
-<text x="1148" y="55" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="end">workplace-success-skills</text>
-<text x="43.0" y="92.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22.5" font-weight="700" fill="#FFFFFF" text-anchor="start">
-  <tspan x="43.0" dy="0">「作为一个虚线的项目领导者，在这个项目启动会上，我应该怎么做？」</tspan>
+<rect x="0.5" y="0.5" width="1199" height="803" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="24" y="22" width="1152" height="92" rx="14" fill="url(#heroBg)"/><rect x="24" y="42" width="4" height="52" rx="2" fill="#2563EB"/><text x="46" y="52" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#60A5FA">QUERY</text>
+<text x="37" y="88" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22.0" font-weight="700" fill="#FFFFFF">「作为一个虚线的项目领导者，在这个项目启动会上，我应该怎么做？」</text>
+<g clip-path="url(#clipLeft)"><rect x="24" y="132" width="564.0" height="594" fill="#F8FAFC"/><rect x="24" y="132" width="564.0" height="74" fill="#F1F5F9"/><rect x="24" y="132" width="564.0" height="4" fill="#DC2626" opacity="0.80"/><line x1="24" y1="206" x2="588.0" y2="206" stroke="#E2E8F0" stroke-width="1"/></g><rect x="24" y="132" width="564.0" height="594" rx="14" fill="none" stroke="#E2E8F0" stroke-width="1.2"/><text x="48" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="0.6" fill="#DC2626">BEFORE</text><text x="48" y="190" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#64748B">无 Skill · 通用大模型</text>
+<g clip-path="url(#clipRight)">
+<rect x="612.0" y="132" width="564.0" height="594" fill="#FFFFFF"/><rect x="612.0" y="132" width="564.0" height="74" fill="url(#afterWash)"/><rect x="612.0" y="132" width="564.0" height="4.5" fill="#2563EB"/><line x1="612.0" y1="206" x2="1176.0" y2="206" stroke="#BFDBFE" stroke-width="1"/>
+<rect x="612.0" y="310" width="564.0" height="104" fill="#F8FBFF"/>
+<rect x="612.0" y="518" width="564.0" height="104" fill="#F8FBFF"/>
+</g>
+<rect x="612.0" y="132" width="564.0" height="594" rx="14" fill="none" stroke="#93C5FD" stroke-width="1.6"/><text x="638.0" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="0.6" fill="#2563EB">AFTER</text><text x="638.0" y="190" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#1E40AF">启用 Skill · 8 书 18 切片</text>
+<circle cx="600.0" cy="169.0" r="20" fill="#2563EB" stroke="#FFFFFF" stroke-width="3.5"/><path d="M 593.0 169.0 L 606.5 169.0 M 601.5 163.8 L 607.0 169.0 L 601.5 174.2" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="233" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#94A3B8">01  会前准备</text>
+<circle cx="56.0" cy="261.0" r="10.5" fill="#FEE2E2"/><path d="M 52.2 257.2 L 59.8 264.8 M 59.8 257.2 L 52.2 264.8" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+<text x="78.0" y="266.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#64748B">
+  <tspan x="78.0" dy="0">只说“找资源老板对齐三句”，漏掉隐形拍板人，缺乏可照搬谈判原话。</tspan>
 </text>
-<rect x="52.0" y="120.0" width="90" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="97.0" y="135.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">虚线项目牵头</text>
-<rect x="150.0" y="120.0" width="101" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="200.5" y="135.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">矩阵组织无实权</text>
-<rect x="259.0" y="120.0" width="79" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="298.5" y="135.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">项目启动会</text>
-<rect x="346.0" y="120.0" width="90" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="391.0" y="135.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">跨部门拿结果</text>
-<rect x="28" y="176" width="446" height="1049.6" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/><path d="M 42 176 L 460 176 Q 474 176 474 190 L 474 224 L 28 224 L 28 190 Q 28 176 42 176 Z" fill="#FEF2F2"/><rect x="28" y="176" width="446" height="4" rx="2" fill="url(#beforeBar)"/><line x1="28" y1="224" x2="474" y2="224" stroke="#FECACA" stroke-width="1"/>
-<rect x="44.0" y="190.0" width="197" height="23" rx="11.5" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1"/><text x="142.5" y="205.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#B91C1C" text-anchor="middle">BEFORE  ·  无 Skill 通用大模型</text>
-<text x="458" y="206" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="500" fill="#64748B" text-anchor="end">基于平均语料 · 常规清单式建议</text>
-<rect x="46" y="238" width="410" height="63.0" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-<text x="58.0" y="260.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" font-weight="500" fill="#334155" text-anchor="start">
-  <tspan x="58.0" dy="0">核心定性：把三件无默认答案的事当场定死（决策边界、投入承诺、成</tspan>
-  <tspan x="58.0" dy="17.5">功标准），否则开得再热闹，后面都会变成你一个人的事。</tspan>
+<circle cx="600.0" cy="258.0" r="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><path d="M 595.5 258.0 L 604.2 258.0 M 600.8 254.5 L 604.5 258.0 L 600.8 261.5" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="233" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#2563EB">01  会前准备</text>
+<circle cx="646.0" cy="264.0" r="10.5" fill="#DBEAFE"/><path d="M 641.6 264.2 L 644.8 267.6 L 650.8 260.6" fill="none" stroke="#2563EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="257.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#1E293B">
+  <tspan x="668.0" dy="0" font-weight="700" fill="#0F172A">明暗两张权力图 + Sponsor 锁台词原话</tspan><tspan font-weight="400" fill="#1E293B"></tspan>
+  <tspan x="668.0" dy="22.0">+ 3–5 人四格共创（70/30 草案）+ 3 点失败预演。</tspan>
 </text>
-<circle cx="58.0" cy="317.0" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="320.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">1</text>
-<text x="72.0" y="321.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#475569">
-  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">会前找关键资源老板拿授权：</tspan><tspan font-weight="400" fill="#475569">找能拍资源的老板对齐三句权限，请他</tspan>
-  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">开场 5 分钟露面背书“这事由稼轩拉通”。</tspan>
+<line x1="44" y1="310" x2="568.0" y2="310" stroke="#E2E8F0" stroke-width="1"/><line x1="632.0" y1="310" x2="1156.0" y2="310" stroke="#E2E8F0" stroke-width="1"/>
+<text x="78" y="337" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#94A3B8">02  会中控场</text>
+<circle cx="56.0" cy="365.0" r="10.5" fill="#FEE2E2"/><path d="M 52.2 361.2 L 59.8 368.8 M 59.8 361.2 L 52.2 368.8" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+<text x="78.0" y="370.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#64748B">
+  <tspan x="78.0" dy="0">泛泛列出“讲清边界与投入”，依赖口头硬威慑“你不交我就升级”。</tspan>
 </text>
-<line x1="72" y1="356.3" x2="450" y2="356.3" stroke="#F1F5F9" stroke-width="1"/>
-<circle cx="58.0" cy="374.0" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="377.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">2</text>
-<text x="72.0" y="378.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#475569">
-  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">会上直接讲明自己有什么权：</tspan><tspan font-weight="400" fill="#475569">明确自拍、拉齐定、必须上升的边界，</tspan>
-  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">避免默认有权力却在冲突时没人认。</tspan>
+<circle cx="600.0" cy="362.0" r="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><path d="M 595.5 362.0 L 604.2 362.0 M 600.8 358.5 L 604.5 362.0 L 600.8 365.5" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="337" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#2563EB">02  会中控场</text>
+<circle cx="646.0" cy="368.0" r="10.5" fill="#DBEAFE"/><path d="M 641.6 368.2 L 644.8 371.6 L 650.8 364.6" fill="none" stroke="#2563EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="361.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#1E293B">
+  <tspan x="668.0" dy="0" font-weight="700" fill="#0F172A">60 分钟 5 段铁律时间盒</tspan><tspan font-weight="400" fill="#1E293B">（8/12/15/15/10m）</tspan>
+  <tspan x="668.0" dy="22.0">+ 单点指名唯一 DRI + 当众复述锁承诺。</tspan>
 </text>
-<line x1="72" y1="413.3" x2="450" y2="413.3" stroke="#F1F5F9" stroke-width="1"/>
-<circle cx="58.0" cy="431.0" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="434.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">3</text>
-<text x="72.0" y="435.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#475569">
-  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">投入成本可见并强调硬升级：</tspan><tspan font-weight="400" fill="#475569">点名投入、交付与撞车让路规则，亮明</tspan>
-  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">“你不交我就升级，而且我真的会升级”。</tspan>
+<line x1="44" y1="414" x2="568.0" y2="414" stroke="#E2E8F0" stroke-width="1"/><line x1="632.0" y1="414" x2="1156.0" y2="414" stroke="#E2E8F0" stroke-width="1"/>
+<text x="78" y="441" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#94A3B8">03  冲突与文化</text>
+<circle cx="56.0" cy="469.0" r="10.5" fill="#FEE2E2"/><path d="M 52.2 465.2 L 59.8 472.8 M 59.8 465.2 L 52.2 472.8" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+<text x="78.0" y="474.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#64748B">
+  <tspan x="78.0" dy="0">把跨团队历史恩怨直接摊上桌面，在强层级文化里极易让自己先出局。</tspan>
 </text>
-<line x1="72" y1="470.3" x2="450" y2="470.3" stroke="#F1F5F9" stroke-width="1"/>
-<circle cx="58.0" cy="488.0" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="491.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">4</text>
-<text x="72.0" y="492.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#475569">
-  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">把成功标准写成可验收句子：</tspan><tspan font-weight="400" fill="#475569">明确“X 日前 Y 指标到 Z、谁确认算完</tspan>
-  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">成”，避免死于“大家都觉得差不多”。</tspan>
+<circle cx="600.0" cy="466.0" r="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><path d="M 595.5 466.0 L 604.2 466.0 M 600.8 462.5 L 604.5 466.0 L 600.8 469.5" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="441" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#2563EB">03  冲突与文化</text>
+<circle cx="646.0" cy="472.0" r="10.5" fill="#DBEAFE"/><path d="M 641.6 472.2 L 644.8 475.6 L 650.8 468.6" fill="none" stroke="#2563EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="465.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#1E293B">
+  <tspan x="668.0" dy="0" font-weight="700" fill="#0F172A">达利欧求真 × 卡耐基留面子</tspan><tspan font-weight="400" fill="#1E293B">：放弃公开魔鬼代言人，</tspan>
+  <tspan x="668.0" dy="22.0">改用“Plan B 风险登记”兜底。</tspan>
 </text>
-<line x1="72" y1="527.3" x2="450" y2="527.3" stroke="#F1F5F9" stroke-width="1"/>
-<circle cx="58.0" cy="545.0" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="548.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">5</text>
-<text x="72.0" y="549.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#475569">
-  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">趁未投入沉没成本摆争抢点：</tspan><tspan font-weight="400" fill="#475569">把资源撞车、优先级冲突、历史恩怨摆</tspan>
-  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">上台面，过了启动会就只能单聊硬推。</tspan>
+<line x1="44" y1="518" x2="568.0" y2="518" stroke="#E2E8F0" stroke-width="1"/><line x1="632.0" y1="518" x2="1156.0" y2="518" stroke="#E2E8F0" stroke-width="1"/>
+<text x="78" y="545" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#94A3B8">04  会后闭环</text>
+<circle cx="56.0" cy="573.0" r="10.5" fill="#FEE2E2"/><path d="M 52.2 569.2 L 59.8 576.8 M 59.8 569.2 L 52.2 576.8" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+<text x="78.0" y="578.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#64748B">
+  <tspan x="78.0" dy="0">24 小时内发常规纪要抄送老板，缺乏防蔓延边界、默认生效与续费抓手。</tspan>
 </text>
-<line x1="72" y1="584.3" x2="450" y2="584.3" stroke="#F1F5F9" stroke-width="1"/>
-<circle cx="58.0" cy="602.0" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="605.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">6</text>
-<text x="72.0" y="606.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#475569">
-  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">启动会三条别做的事：</tspan><tspan font-weight="400" fill="#475569">不在会上抠方案细节；不让老板讲完就走；不</tspan>
-  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">在无明确 owner 和日期下散会。</tspan>
+<circle cx="600.0" cy="570.0" r="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><path d="M 595.5 570.0 L 604.2 570.0 M 600.8 566.5 L 604.5 570.0 L 600.8 573.5" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="545" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#2563EB">04  会后闭环</text>
+<circle cx="646.0" cy="576.0" r="10.5" fill="#DBEAFE"/><path d="M 641.6 576.2 L 644.8 579.6 L 650.8 572.6" fill="none" stroke="#2563EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="569.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#1E293B">
+  <tspan x="668.0" dy="0" font-weight="700" fill="#0F172A">2 小时发 5 块结构化纪要</tspan><tspan font-weight="400" fill="#1E293B">（含不做清单 + 次日 12 点默认生效）</tspan>
+  <tspan x="668.0" dy="22.0">+ 2 周必赢小里程碑 + Sponsor 续费。</tspan>
 </text>
-<line x1="72" y1="641.3" x2="450" y2="641.3" stroke="#F1F5F9" stroke-width="1"/>
-<circle cx="58.0" cy="659.0" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="662.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">7</text>
-<text x="72.0" y="663.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#475569">
-  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">会后 24 小时发书面纪要：</tspan><tspan font-weight="400" fill="#475569">逐条写明 owner + 日期，抄送所有相关方</tspan>
-  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">的直线老板，靠留痕扩大影响半径。</tspan>
+<line x1="44" y1="622" x2="568.0" y2="622" stroke="#E2E8F0" stroke-width="1"/><line x1="632.0" y1="622" x2="1156.0" y2="622" stroke="#E2E8F0" stroke-width="1"/>
+<text x="78" y="649" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#94A3B8">05  红线与变形</text>
+<circle cx="56.0" cy="677.0" r="10.5" fill="#FEE2E2"/><path d="M 52.2 673.2 L 59.8 680.8 M 59.8 673.2 L 52.2 680.8" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+<text x="78.0" y="682.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#64748B">
+  <tspan x="78.0" dy="0">无权责红线与场景区分，遇外部客户、无 Sponsor 或急单直接失效。</tspan>
 </text>
-<rect x="46" y="848.8" width="410" height="78.0" rx="10" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/><rect x="46" y="848.8" width="4" height="78.0" rx="2" fill="#F59E0B"/><text x="60" y="869.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#92400E">为什么这套常规打法在真实矩阵组织容易踩空？</text>
-<text x="60.0" y="887.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.8" font-weight="400" fill="#78350F" text-anchor="start">
-  <tspan x="60.0" dy="0">道理都对，但高度依赖“硬威胁升级”且缺少会前共创筹码、隐形权力</tspan>
-  <tspan x="60.0" dy="17.0">图与分钟级控场脚本，一到强层级现场极易沦为孤立单推。</tspan>
+<circle cx="600.0" cy="674.0" r="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><path d="M 595.5 674.0 L 604.2 674.0 M 600.8 670.5 L 604.5 674.0 L 600.8 677.5" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="649" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#2563EB">05  红线与变形</text>
+<circle cx="646.0" cy="680.0" r="10.5" fill="#DBEAFE"/><path d="M 641.6 680.2 L 644.8 683.6 L 650.8 676.6" fill="none" stroke="#2563EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="668.0" y="673.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.4" font-weight="400" fill="#1E293B">
+  <tspan x="668.0" dy="0" font-weight="700" fill="#0F172A">5 条虚线红线 + 3 种变形预案</tspan><tspan font-weight="400" fill="#1E293B">（拒接无授权责任 / 禁多头负责；</tspan>
+  <tspan x="668.0" dy="22.0">外部 / 无 Sponsor / 紧急强推）。</tspan>
 </text>
-<rect x="46" y="940.8" width="410" height="266.8" rx="10" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.2"/><text x="60" y="964.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#BE123C">诊断：裸模型输出的 6 大实战盲区</text>
-<rect x="60.0" y="976.8" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="69.0" y="994.3" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× 缺可照搬话术</text>
-<text x="69.0" y="1009.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
-  <tspan x="69.0" dy="0">只说“对齐三句”，没有真实向老</tspan>
-  <tspan x="69.0" dy="14.8">板谈权的台词</tspan>
-</text>
-<rect x="256.0" y="976.8" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="265.0" y="994.3" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× 缺隐形权力图</text>
-<text x="265.0" y="1009.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
-  <tspan x="265.0" dy="0">只看组织架构表，漏掉不挂名但能</tspan>
-  <tspan x="265.0" dy="14.8">定调的隐形人</tspan>
-</text>
-<rect x="60.0" y="1050.4" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="69.0" y="1067.9" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× 缺60分钟时间盒</text>
-<text x="69.0" y="1083.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
-  <tspan x="69.0" dy="0">平铺建议，缺乏防跑偏、防抢答的</tspan>
-  <tspan x="69.0" dy="14.8">分段控场机制</tspan>
-</text>
-<rect x="256.0" y="1050.4" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="265.0" y="1067.9" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× 缺虚线5条红线</text>
-<text x="265.0" y="1083.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
-  <tspan x="265.0" dy="0">被塞无授权 KPI 时，没给当场把</tspan>
-  <tspan x="265.0" dy="14.8">权责谈对等的打法</tspan>
-</text>
-<rect x="60.0" y="1124.0" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="69.0" y="1141.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× 缺3种场景变形</text>
-<text x="69.0" y="1157.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
-  <tspan x="69.0" dy="0">未区分含外部客户、无 sponsor、</tspan>
-  <tspan x="69.0" dy="14.8">老板强推急单</tspan>
-</text>
-<rect x="256.0" y="1124.0" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="265.0" y="1141.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× 缺原则张力取舍</text>
-<text x="265.0" y="1157.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
-  <tspan x="265.0" dy="0">未权衡强层级下“硬刚升级/挑刺”</tspan>
-  <tspan x="265.0" dy="14.8">与“留面子”的冲突</tspan>
-</text>
-<rect x="494" y="176" width="678" height="1049.6" rx="14" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/><path d="M 508 176 L 1158 176 Q 1172 176 1172 190 L 1172 224 L 494 224 L 494 190 Q 494 176 508 176 Z" fill="#EEF2FF"/><rect x="494" y="176" width="678" height="4" rx="2" fill="url(#afterBar)"/><line x1="494" y1="224" x2="1172" y2="224" stroke="#C7D2FE" stroke-width="1"/>
-<rect x="512.0" y="190.0" width="197" height="23" rx="11.5" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/><text x="610.5" y="205.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="middle">AFTER  ·  启用职场成功学 Skill</text>
-<rect x="1015.0" y="190.0" width="139" height="23" rx="11.5" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="1"/><text x="1084.5" y="205.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">跨 8 书 · 实读 18 切片</text>
-<rect x="512" y="238" width="642" height="81.0" rx="10" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/><rect x="512" y="238" width="4.5" height="81.0" rx="2" fill="#0284C7"/><text x="527" y="259" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0369A1">核心破题：别开成“宣讲会”，要开成“授权与承诺的签约会”</text>
-<text x="527.0" y="278.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" font-weight="400" fill="#0F172A" text-anchor="start">
-  <tspan x="527.0" dy="0">虚线领导者的权力只有三大来源：sponsor 公开背书 + 书面共识 + 手上可交换筹码。启动会是唯一低成本一次</tspan>
-  <tspan x="527.0" dy="17.5">拿齐三样的窗口（散会后成本翻十倍）。会前 48 小时的活决定七成成败。</tspan>
-</text>
-<rect x="512" y="332.0" width="642" height="268.8" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/><text x="526" y="354.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">一、会前 48 小时：5 步把会议变成“确认会”而非“讨论会”</text>
-<circle cx="534.0" cy="370.0" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="373.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">1</text>
-<text x="548.0" y="374.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.9" fill="#334155">
-  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">先画明暗两张权力图：</tspan><tspan font-weight="400" fill="#334155">摸清真实握排期/HC的直线老板 + 不挂名但一句话定调的隐形拍板人，会前拉进公开授</tspan>
-  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">权闭环。</tspan>
-</text>
-<circle cx="534.0" cy="406.8" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="410.3" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">2</text>
-<text x="548.0" y="410.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.9" fill="#334155">
-  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">跟 sponsor 单独锁三件事并提前定台词：</tspan><tspan font-weight="400" fill="#334155">锁冲突裁决人、排期/升级授权与开场原话，会上才谈就晚了：</tspan>
-</text>
-<rect x="546" y="420.8" width="594" height="70.4" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/><rect x="546" y="420.8" width="3.5" height="70.4" rx="1.5" fill="#2563EB"/><text x="558" y="436.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.8" font-weight="700" fill="#2563EB">可直接照搬 · 会前向 Sponsor 锁台词原话</text>
-<text x="558.0" y="453.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.4" font-weight="500" fill="#1E3A8A" text-anchor="start">
-  <tspan x="558.0" dy="0">「老板，这项目我愿实名扛结果。需您帮三件事：一是会上公开讲‘本项目优先级高于本季默认排期，冲突由我</tspan>
-  <tspan x="558.0" dy="16.2">裁决’；二是给排期协调权和升级通道；三是三个月没到 X 我按 Y 复盘。三条到位，执行我全包。」</tspan>
-</text>
-<circle cx="534.0" cy="509.2" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="512.7" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">3</text>
-<text x="548.0" y="513.2" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.9" fill="#334155">
-  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">3–5 位关键人会前 1-on-1：</tspan><tspan font-weight="400" fill="#334155">三分钟算清四格（绩效/怕背锅/消耗/他老板逼啥）+ 发 70% 草案留 [待XX定] 共</tspan>
-  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">创槽，把挑刺者变联合发起人。</tspan>
-</text>
-<circle cx="534.0" cy="546.0" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="549.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">4</text>
-<text x="548.0" y="550.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.9" fill="#334155">
-  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">议程只写一个终局产出：</tspan><tspan font-weight="400" fill="#334155">写进邀请：本次唯一产出为锁定 V1 范围 + 各模块唯一负责人 + 首个里程碑日期。</tspan>
-</text>
-<circle cx="534.0" cy="566.0" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="569.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">5</text>
-<text x="548.0" y="570.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.9" fill="#334155">
-  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">提前做完 3 点失败预演：</tspan><tspan font-weight="400" fill="#334155">预演虚线项目三大死法（本职挤占/接口无人拍板/指标口径不一），会上作为“风险</tspan>
-  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">登记”抛出。</tspan>
-</text>
-<rect x="512" y="612.8" width="642" height="216.4" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/><text x="526" y="634.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">二、会中控场：60 分钟严格五段时间盒（不许跳步）</text>
-<rect x="526.0" y="646.8" width="116.4" height="102.4" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="526.0" y="646.8" width="116.4" height="20" rx="8" fill="#1D4ED8"/><rect x="526.0" y="658.8" width="116.4" height="8" fill="#1D4ED8"/><text x="584.2" y="660.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">0-8m</text><text x="533.0" y="682.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Sponsor 开场</text>
-<text x="533.0" y="698.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
-  <tspan x="533.0" dy="0">讲清为什么、优先级</tspan>
-  <tspan x="533.0" dy="14.8">与冲突裁决（缺席则</tspan>
-  <tspan x="533.0" dy="14.8">复述并会后书面确认）</tspan>
-</text>
-<rect x="650.4" y="646.8" width="116.4" height="102.4" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="650.4" y="646.8" width="116.4" height="20" rx="8" fill="#0284C7"/><rect x="650.4" y="658.8" width="116.4" height="8" fill="#0284C7"/><text x="708.6" y="660.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">8-20m</text><text x="657.4" y="682.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">只对齐目标</text>
-<text x="657.4" y="698.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
-  <tspan x="657.4" dy="0">写一句可验证口径：</tspan>
-  <tspan x="657.4" dy="14.8">谁、何时、哪指标到</tspan>
-  <tspan x="657.4" dy="14.8">多少，禁谈方案</tspan>
-</text>
-<rect x="774.8" y="646.8" width="116.4" height="102.4" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="774.8" y="646.8" width="116.4" height="20" rx="8" fill="#0D9488"/><rect x="774.8" y="658.8" width="116.4" height="8" fill="#0D9488"/><text x="833.0" y="660.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">20-35m</text><text x="781.8" y="682.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">摆问题风险</text>
-<text x="781.8" y="698.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
-  <tspan x="781.8" dy="0">抛预演三大死法请补</tspan>
-  <tspan x="781.8" dy="14.8">充，有人抢答方案一</tspan>
-  <tspan x="781.8" dy="14.8">律先记白板归位</tspan>
-</text>
-<rect x="899.2" y="646.8" width="116.4" height="102.4" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="899.2" y="646.8" width="116.4" height="20" rx="8" fill="#0F766E"/><rect x="899.2" y="658.8" width="116.4" height="8" fill="#0F766E"/><text x="957.4" y="660.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">35-50m</text><text x="906.2" y="682.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">单点锁分工</text>
-<text x="906.2" y="698.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
-  <tspan x="906.2" dy="0">禁“A和B一起”，直</tspan>
-  <tspan x="906.2" dy="14.8">接单点指名（@张三</tspan>
-  <tspan x="906.2" dy="14.8">周四18:00交付）</tspan>
-</text>
-<rect x="1023.6" y="646.8" width="116.4" height="102.4" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="1023.6" y="646.8" width="116.4" height="20" rx="8" fill="#4338CA"/><rect x="1023.6" y="658.8" width="116.4" height="8" fill="#4338CA"/><text x="1081.8" y="660.6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">50-60m</text><text x="1030.6" y="682.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">复述锁承诺</text>
-<text x="1030.6" y="698.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
-  <tspan x="1030.6" dy="0">执行人亲口复述；点</tspan>
-  <tspan x="1030.6" dy="14.8">名沉默关键人，会后</tspan>
-  <tspan x="1030.6" dy="14.8">1-on-1 摸顾虑</tspan>
-</text>
-<rect x="526" y="759.2" width="614" height="54.0" rx="7" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/><rect x="526" y="759.2" width="3.5" height="54.0" rx="1.5" fill="#D97706"/>
-<text x="538.0" y="777.2" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.4" font-weight="600" fill="#92400E" text-anchor="start">
-  <tspan x="538.0" dy="0">关键文化取舍： 绝不在启动会做公开拆台式“魔鬼代言人”（虚线+首会+强层级会让你先出局）；改将风险包装为</tspan>
-  <tspan x="538.0" dy="16.0">“若 X 不成立的 Plan B 兜底”。</tspan>
-</text>
-<rect x="512" y="841.2" width="340" height="160.4" rx="10" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/><text x="524" y="863.2" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">三、会后 2 小时：5 块结构化纪要才是真权力</text>
-<circle cx="528.0" cy="877.0" r="2.7" fill="#0D9488"/>
-<text x="539.0" y="881.2" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">拍板+不做范围：</tspan><tspan font-weight="400" fill="#334155">写清已拍板结论与明确不做的范围，防蔓</tspan>
-  <tspan x="539.0" dy="16.2" font-weight="400" fill="#334155">延。</tspan>
-</text>
-<circle cx="528.0" cy="911.2" r="2.7" fill="#0D9488"/>
-<text x="539.0" y="915.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">四列行动项表：</tspan><tspan font-weight="400" fill="#334155">交付物 | 唯一负责人 | 验收标准 | 截止期。</tspan>
-</text>
-<circle cx="528.0" cy="929.2" r="2.7" fill="#0D9488"/>
-<text x="539.0" y="933.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">待决分歧项：</tspan><tspan font-weight="400" fill="#334155">写明悬而未决分歧 + 谁在什么时候拍板。</tspan>
-</text>
-<circle cx="528.0" cy="947.2" r="2.7" fill="#0D9488"/>
-<text x="539.0" y="951.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">默认生效条款：</tspan><tspan font-weight="400" fill="#334155">「明日 12:00 前无书面异议即按此执行。」</tspan>
-</text>
-<circle cx="528.0" cy="965.2" r="2.7" fill="#0D9488"/>
-<text x="539.0" y="969.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">24h 逾期升级：</tspan><tspan font-weight="400" fill="#334155">截止前 24h 有延期风险须群内同步我与老</tspan>
-  <tspan x="539.0" dy="16.2" font-weight="400" fill="#334155">板。</tspan>
-</text>
-<rect x="864" y="841.2" width="290" height="160.4" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/><text x="876" y="863.2" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#1E40AF">四、30 天内别熄火（长效闭环）</text>
-<circle cx="880.0" cy="877.0" r="2.7" fill="#2563EB"/>
-<text x="891.0" y="881.2" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="891.0" dy="0" font-weight="700" fill="#0F172A">固定节奏：</tspan><tspan font-weight="400" fill="#334155">双周 30 分钟 sync + 一页红黄绿看</tspan>
-  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">板 + 异常进问题日志，不靠临时拉群。</tspan>
-</text>
-<circle cx="880.0" cy="915.2" r="2.7" fill="#2563EB"/>
-<text x="891.0" y="919.4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="891.0" dy="0" font-weight="700" fill="#0F172A">必赢首里程碑：</tspan><tspan font-weight="400" fill="#334155">两周内可见、小到一定能赢，迅</tspan>
-  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">速立住“说话算数”口碑。</tspan>
-</text>
-<circle cx="880.0" cy="953.4" r="2.7" fill="#2563EB"/>
-<text x="891.0" y="957.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="891.0" dy="0" font-weight="700" fill="#0F172A">显性归功：</tspan><tspan font-weight="400" fill="#334155">立项文档写 Project Lead，周报写</tspan>
-  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">你主导的决策与指标，别只写“团队”。</tspan>
-</text>
-<rect x="512" y="1013.6" width="340" height="194.0" rx="10" fill="#FFF5F5" stroke="#FECACA" stroke-width="1"/><text x="524" y="1035.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">五、虚线领导者的 5 条红线</text>
-<circle cx="532.0" cy="1051.6" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1055.1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">1</text>
-<text x="546.0" y="1055.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.4" fill="#334155">
-  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">不接无授权责任：</tspan><tspan font-weight="400" fill="#334155">被塞指标时当众接目标同时要回协调、</tspan>
-  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">升级、补资源三授权。</tspan>
-</text>
-<circle cx="532.0" cy="1085.6" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1089.1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">2</text>
-<text x="546.0" y="1089.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.4" fill="#334155">
-  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">绝不多头负责：</tspan><tspan font-weight="400" fill="#334155">“A 和 B 共同负责”等于没人负责。</tspan>
-</text>
-<circle cx="532.0" cy="1103.6" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1107.1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">3</text>
-<text x="546.0" y="1107.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.4" fill="#334155">
-  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">不群发100%终稿：</tspan><tspan font-weight="400" fill="#334155">留 30% 共创空间，避免首会埋下“那</tspan>
-  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">是你的事”。</tspan>
-</text>
-<circle cx="532.0" cy="1137.6" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1141.1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">4</text>
-<text x="546.0" y="1141.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.4" fill="#334155">
-  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">不滥用@老板施压：</tspan><tspan font-weight="400" fill="#334155">先私聊提醒，触红线再按既定机制公</tspan>
-  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">开升级。</tspan>
-</text>
-<circle cx="532.0" cy="1171.6" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1175.1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">5</text>
-<text x="546.0" y="1175.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.4" fill="#334155">
-  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">续费 sponsor 露面：</tspan><tspan font-weight="400" fill="#334155">首个里程碑与首次延期再请其出现，</tspan>
-  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">续费虚线权威。</tspan>
-</text>
-<rect x="864" y="1013.6" width="290" height="194.0" rx="10" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/><text x="876" y="1035.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#3730A3">六、三种常见变形的打法调整</text>
-<circle cx="880.0" cy="1051.4" r="2.7" fill="#4F46E5"/>
-<text x="891.0" y="1055.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="891.0" dy="0" font-weight="700" fill="#312E81">含外部合作方/客户：</tspan><tspan font-weight="400" fill="#334155">会前问清签字权，验收标</tspan>
-  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">准与书面变更写进纪要。</tspan>
-</text>
-<circle cx="880.0" cy="1091.6" r="2.7" fill="#4F46E5"/>
-<text x="891.0" y="1095.8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="891.0" dy="0" font-weight="700" fill="#312E81">无 sponsor 站台：</tspan><tspan font-weight="400" fill="#334155">降级为共创会，先跑通两个</tspan>
-  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">小闭环拿结果再正式立项。</tspan>
-</text>
-<circle cx="880.0" cy="1131.8" r="2.7" fill="#4F46E5"/>
-<text x="891.0" y="1136.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#334155">
-  <tspan x="891.0" dy="0" font-weight="700" fill="#312E81">老板强推急单：</tspan><tspan font-weight="400" fill="#334155">跳过共创，但立刻锁死砍范围清</tspan>
-  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">单与止损线。</tspan>
-</text>
-<rect x="28" y="1243.6" width="1144" height="257.0" rx="14" fill="url(#heroGrad)"/><text x="46" y="1270.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.0" font-weight="700" fill="#38BDF8">参考原则融合与取舍  ·  实际精读并融合 18 个切片，跨 8 本职场经典</text>
-<rect x="46.0" y="1283.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="57.0" y="1302.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">德鲁克《卓有成效》</text><text x="57.0" y="1320.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch1/2/7 · 外部成果、双周节奏、柔化异议</text>
-<rect x="325.5" y="1283.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="336.5" y="1302.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">达利欧《原则》</text><text x="336.5" y="1320.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">生2/工4,6,7,16 · 五步议程、唯一RP、治理</text>
-<rect x="605.0" y="1283.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="616.0" y="1302.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">西奥迪尼《影响力》</text><text x="616.0" y="1320.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch4/7 · 单点指名、复述留痕、默认生效</text>
-<rect x="884.5" y="1283.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="895.5" y="1302.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">纳瓦尔《纳瓦尔宝典》</text><text x="895.5" y="1320.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">1.4 · DRI实名担责 + 只担可控之责</text>
-<rect x="46.0" y="1341.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="57.0" y="1360.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">卡耐基《人性的弱点》</text><text x="57.0" y="1378.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch16/17 · 70/30共创 + 四格激励速算</text>
-<rect x="325.5" y="1341.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="336.5" y="1360.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">柯维《七个习惯》</text><text x="336.5" y="1378.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch4/7 · 一页纸终局DoD + 双赢账本</text>
-<rect x="605.0" y="1341.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="616.0" y="1360.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">桑德伯格《向前一步》</text><text x="616.0" y="1378.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch2 · 坐主桌 + 开场发声立权威</text>
-<rect x="884.5" y="1341.6" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="895.5" y="1360.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">克利尔 / 曼狄诺</text><text x="895.5" y="1378.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">原子Ch17 / 推销员Ch6 · 微契约 + 3×1授权</text>
-<rect x="46.0" y="1403.6" width="547.0" height="75.0" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1"/><rect x="46.0" y="1403.6" width="4" height="75.0" rx="2" fill="#F59E0B"/><text x="60.0" y="1424.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#F59E0B">核心张力 1：桥水“极度求真/魔鬼代言人” vs 卡耐基“留足面子”</text>
-<text x="60.0" y="1443.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.6" font-weight="400" fill="#E2E8F0" text-anchor="start">
-  <tspan x="60.0" dy="0">虚线 + 首会 + 强层级文化下，用后者包装前者——以失败预演与 Plan B 兜底提风险，绝不做公开</tspan>
-  <tspan x="60.0" dy="16.5">拆台。</tspan>
-</text>
-<rect x="607.0" y="1403.6" width="547.0" height="75.0" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1"/><rect x="607.0" y="1403.6" width="4" height="75.0" rx="2" fill="#14B8A6"/><text x="621.0" y="1424.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#14B8A6">核心张力 2：柯维“共创参与感” vs 会前推进效率</text>
-<text x="621.0" y="1443.6" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.6" font-weight="400" fill="#E2E8F0" text-anchor="start">
-  <tspan x="621.0" dy="0">会前 3–5 场 1-on-1 成本虽高，但直接决定会中是否有人拆台——坚决保留为不可省略前置动作。</tspan>
-</text>
+<rect x="24" y="742" width="1152" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/><text x="600.0" y="767.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.6" text-anchor="middle"><tspan font-weight="700" fill="#0F172A">融合 8 部经典 · 18 个实读切片：  </tspan><tspan font-weight="500" fill="#475569">德鲁克 · 达利欧 · 西奥迪尼 · 纳瓦尔 · 卡耐基 · 柯维 · 桑德伯格 · 克利尔 / 曼狄诺</tspan></text>
 </svg>
