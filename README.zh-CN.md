@@ -40,6 +40,8 @@
 
 下面展示同一个真实职场难题下，**裸大模型（Before）**与**启用本 Skill 后（After）**的完整输出对比（以下为真实未删减案例全文）。
 
+![实战案例：虚线项目领导者启动会 — Query / Before / After](./assets/case-study-zh.svg)
+
 ### 核心维度差异一览
 
 | 对比维度 | Before（无 Skill 裸模型） | After（启用本 Skill 跨 8 书 18 切片融合） |
@@ -53,7 +55,8 @@
 | **会后锁权** | 24 小时内发普通纪要 | **会后 2 小时结构化纪要 5 大强制模块**，含**明确不做的范围**、**默认生效条款**与**24h 预警升级机制** |
 | **长效闭环与边界** | 停在发完纪要 | 补齐 **30 天防熄火节奏**、**虚线领导五条红线**（含当场把无授权责任谈成权责对等的现成话术）、**三种场景变形**及文末 **18 切片跨 8 书溯源与取舍说明** |
 
----
+<details>
+<summary><strong>点击展开完整未删减 Before vs. After 原文与可照搬话术（Question + Before + After + 18 切片跨 8 书原则融合与取舍）</strong></summary>
 
 ### 提问（Question）
 
@@ -154,6 +157,8 @@
 - **桑德伯格《向前一步》Ch2 / 《原子习惯》Ch17 / 《世界上最伟大的推销员》Ch6**：坐主桌与开场发声、5 要素公开微契约与逾期升级、3×1 授权契约（资源+红线+回报对等）。
 - **核心张力取舍**：桥水"极度求真 + 公开魔鬼代言人" vs 卡耐基"留面子"——在虚线 + 首会 + 强层级文化的约束下，选了后者包装前者（失败预演式提风险，不做公开拆台）；柯维"共创参与" vs 效率——会前 1-on-1 成本高但决定会中有没有人拆台，保留。
 
+</details>
+
 ---
 
 ## 全库 14 部职场经典清单
@@ -245,10 +250,13 @@ python3 skills/china-workplace-success/scripts/index_lines.py --json
 
 ```text
 workplace-success-skills/
-├── README.md                                  # 英文首页介绍与完整英译 Before/After 实战案例
-├── README.zh-CN.md                            # 简体中文介绍与原版 Before/After 实战案例
+├── README.md                                  # 英文首页介绍与 Before/After 视觉案例图
+├── README.zh-CN.md                            # 简体中文介绍与原版 Before/After 案例图
 ├── LICENSE                                    # MIT 开源协议
 ├── .gitignore
+├── assets/
+│   ├── case-study-en.svg                      # 英文版 Query / Before / After 信息图
+│   └── case-study-zh.svg                      # 中文版 Query / Before / After 信息图
 └── skills/
     ├── workplace-success/                     # 全英文全局 Skill（12 部美系经典，213 单元）
     │   ├── SKILL.md                           # 路由总表与强制综合协议（331 行 / 39.6 KB）

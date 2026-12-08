@@ -40,6 +40,8 @@ Every single chapter/unit in both libraries follows a unified **7-module tactica
 
 To see the difference between a vanilla LLM answer and an agent equipped with these skills, compare the **real, unedited outputs** to the exact same workplace question below.
 
+![Case Study: Dotted-Line Project Lead Kickoff — Query, Before vs. After](./assets/case-study-en.svg)
+
 ### Key Dimensions Comparison
 
 | Dimension | Before (Vanilla LLM) | After (With Workplace Success Skill) |
@@ -53,7 +55,8 @@ To see the difference between a vanilla LLM answer and an agent equipped with th
 | **Post-Meeting Lock-In** | "Send recap within 24h" | **2-hour structured recap with 5 enforceable blocks**, including explicit out-of-scope, **opt-out default execution clause**, and 24h pre-delay escalation trigger |
 | **Execution Hygiene & Edge Cases** | Stops at the meeting recap | Adds **30-day momentum cadence**, **5 hard red lines** (with live pushback script against authority-free accountability), **3 scenario variations**, and full **18-slice / 8-book principle attribution** |
 
----
+<details>
+<summary><strong>Click to expand full unedited Before vs. After transcript &amp; copy-ready scripts (Question + Before + After + 18-Slice / 8-Book Attribution)</strong></summary>
 
 ### The Question
 
@@ -154,6 +157,8 @@ Lock a recurring **biweekly 30-minute sync + 1-page Red/Yellow/Green dashboard**
 - **Sandberg, *Lean In* (Ch. 2) / Clear, *Atomic Habits* (Ch. 17) / Mandino, *The Greatest Salesman in the World* (Ch. 6)**: Claiming the main seat and early voice, 5-element public micro-contracts with escalation triggers, and the 3x1 authorization charter (resources + red lines + aligned accountability).
 - **Core Tension Trade-offs**: **Dalio's radical truth & public devil's advocate vs. Carnegie's face-saving**—under the constraints of *dotted-line status + first meeting + hierarchical culture*, Carnegie's wrapper governs Dalio's substance (surfacing risks as pre-mortem contingencies rather than public confrontation). **Covey's co-creation vs. speed**—pre-meeting 1-on-1s carry upfront time cost, but determine whether key peers support or sabotage you in the room, so they are kept non-negotiable.
 
+</details>
+
 ---
 
 ## Complete Library: 14 Classics Covered
@@ -245,10 +250,13 @@ python3 skills/workplace-success/scripts/index_lines.py --json
 
 ```text
 workplace-success-skills/
-├── README.md                                  # English overview & full Before/After case study
+├── README.md                                  # English overview & visual Before/After case study
 ├── README.zh-CN.md                            # Simplified Chinese overview & original case study
 ├── LICENSE                                    # MIT License
 ├── .gitignore
+├── assets/
+│   ├── case-study-en.svg                      # English Query / Before / After visual infographic
+│   └── case-study-zh.svg                      # Chinese Query / Before / After visual infographic
 └── skills/
     ├── workplace-success/                     # 100% English Skill (12 US classics, 213 units)
     │   ├── SKILL.md                           # Routing index & mandatory synthesis protocol (331 lines, 39.6 KB)

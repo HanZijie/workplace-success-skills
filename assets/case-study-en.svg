@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1703" width="1200" height="1703" role="img" aria-label="Workplace Success Skills Case Study Comparison">
+<defs>
+  <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0F172A"/>
+    <stop offset="100%" stop-color="#1E293B"/>
+  </linearGradient>
+  <linearGradient id="afterBar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#2563EB"/>
+    <stop offset="100%" stop-color="#0D9488"/>
+  </linearGradient>
+  <linearGradient id="beforeBar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#94A3B8"/>
+    <stop offset="100%" stop-color="#E11D48"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="1702" rx="20" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="28" y="24" width="1144" height="132" rx="16" fill="url(#heroGrad)"/><rect x="28" y="42" width="5" height="96" rx="2.5" fill="#38BDF8"/>
+<rect x="52.0" y="40.0" width="236" height="22" rx="11.0" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/><text x="170.0" y="54.7" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8" text-anchor="middle">REAL-WORLD CASE STUDY  ·  QUERY</text>
+<text x="1148" y="55" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="end">workplace-success-skills</text>
+<text x="52.0" y="92.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21.5" font-weight="700" fill="#FFFFFF" text-anchor="start">
+  <tspan x="52.0" dy="0">"As a dotted-line project leader, what should I do in this project kickoff meeting?"</tspan>
+</text>
+<rect x="52.0" y="120.0" width="114" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="109.0" y="135.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">Dotted-Line Lead</text>
+<rect x="174.0" y="120.0" width="128" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="238.0" y="135.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">Matrix Organization</text>
+<rect x="310.0" y="120.0" width="102" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="361.0" y="135.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">Project Kickoff</text>
+<rect x="420.0" y="120.0" width="171" height="23" rx="11.5" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="505.5" y="135.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="500" fill="#CBD5E1" text-anchor="middle">Cross-Functional Alignment</text>
+<rect x="28" y="176" width="446" height="1227.1" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/><path d="M 42 176 L 460 176 Q 474 176 474 190 L 474 224 L 28 224 L 28 190 Q 28 176 42 176 Z" fill="#FEF2F2"/><rect x="28" y="176" width="446" height="4" rx="2" fill="url(#beforeBar)"/><line x1="28" y1="224" x2="474" y2="224" stroke="#FECACA" stroke-width="1"/>
+<rect x="44.0" y="190.0" width="173" height="23" rx="11.5" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1"/><text x="130.5" y="205.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#B91C1C" text-anchor="middle">BEFORE  ·  VANILLA LLM</text>
+<text x="458" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="500" fill="#64748B" text-anchor="end">No Skill · Blended Average Advice</text>
+<rect x="46" y="238" width="410" height="80.5" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="58.0" y="260.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="500" fill="#334155" text-anchor="start">
+  <tspan x="58.0" dy="0">Core framing: Lock 3 things with no default answers (decision</tspan>
+  <tspan x="58.0" dy="17.5">boundaries, effort commitments, success criteria) — otherwise</tspan>
+  <tspan x="58.0" dy="17.5">the whole project collapses onto your shoulders.</tspan>
+</text>
+<circle cx="58.0" cy="334.5" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="338.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">1</text>
+<text x="72.0" y="338.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">
+  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">Pre-Meeting Authorization: </tspan><tspan font-weight="400" fill="#475569">Talk to resource managers (not just</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">your boss) to align 3 lines &amp; get a 5-min kickoff cameo ('Alex is</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">driving this').</tspan>
+</text>
+<line x1="72" y1="391.8" x2="450" y2="391.8" stroke="#F1F5F9" stroke-width="1"/>
+<circle cx="58.0" cy="409.5" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="413.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">2</text>
+<text x="72.0" y="413.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">
+  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">State Decision Boundaries Live: </tspan><tspan font-weight="400" fill="#475569">Spell out what you decide solo,</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">align on, or escalate — don't assume implicit authority until</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">conflict hits.</tspan>
+</text>
+<line x1="72" y1="466.8" x2="450" y2="466.8" stroke="#F1F5F9" stroke-width="1"/>
+<circle cx="58.0" cy="484.5" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="488.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">3</text>
+<text x="72.0" y="488.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">
+  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">Visible Effort &amp; Hard Escalation: </tspan><tspan font-weight="400" fill="#475569">Name weekly hours,</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">deliverables &amp; who yields on collision; state 'If you miss</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">delivery, I will escalate — and mean it.'</tspan>
+</text>
+<line x1="72" y1="541.8" x2="450" y2="541.8" stroke="#F1F5F9" stroke-width="1"/>
+<circle cx="58.0" cy="559.5" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="563.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">4</text>
+<text x="72.0" y="563.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">
+  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">Verifiable Success Criteria: </tspan><tspan font-weight="400" fill="#475569">Replace vague goals with 'By Date</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">X, Metric Y reaches Z, and Person W signs off as complete.'</tspan>
+</text>
+<line x1="72" y1="598.8" x2="450" y2="598.8" stroke="#F1F5F9" stroke-width="1"/>
+<circle cx="58.0" cy="616.5" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="620.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">5</text>
+<text x="72.0" y="620.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">
+  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">Surface Known Flashpoints: </tspan><tspan font-weight="400" fill="#475569">Put schedule collisions, priority</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">conflicts &amp; historical cross-team friction on the table before</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">sunk costs build.</tspan>
+</text>
+<line x1="72" y1="673.8" x2="450" y2="673.8" stroke="#F1F5F9" stroke-width="1"/>
+<circle cx="58.0" cy="691.5" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="695.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">6</text>
+<text x="72.0" y="695.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">
+  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">Three Kickoff Don'ts: </tspan><tspan font-weight="400" fill="#475569">Don't debate solution details; don't let the</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">sponsor speak and walk out; never adjourn without owners and</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">dates.</tspan>
+</text>
+<line x1="72" y1="748.8" x2="450" y2="748.8" stroke="#F1F5F9" stroke-width="1"/>
+<circle cx="58.0" cy="766.5" r="8" fill="#64748B" opacity="0.14"/><text x="58.0" y="770.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">7</text>
+<text x="72.0" y="770.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">
+  <tspan x="72.0" dy="0" font-weight="700" fill="#1E293B">24-Hour Meeting Recap: </tspan><tspan font-weight="400" fill="#475569">Send line-by-line owner + date notes</tspan>
+  <tspan x="72.0" dy="18.0" font-weight="400" fill="#475569">within 24h, CC'ing every stakeholder's functional manager.</tspan>
+</text>
+<rect x="46" y="1009.3" width="410" height="95.0" rx="10" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/><rect x="46" y="1009.3" width="4" height="95.0" rx="2" fill="#F59E0B"/><text x="60" y="1030.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#92400E">WHY THIS FAILS IN REAL MATRIX ORGANIZATIONS</text>
+<text x="60.0" y="1048.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="400" fill="#78350F" text-anchor="start">
+  <tspan x="60.0" dy="0">Reasonable principles on paper — yet it relies on blunt escalation</tspan>
+  <tspan x="60.0" dy="17.0">threats, skips pre-meeting coalition building, and gives zero</tspan>
+  <tspan x="60.0" dy="17.0">concrete scripts or timeboxed meeting choreography.</tspan>
+</text>
+<rect x="46" y="1118.3" width="410" height="266.8" rx="10" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.2"/><text x="60" y="1142.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#BE123C">DIAGNOSIS: 6 CRITICAL GAPS IN VANILLA OUTPUT</text>
+<rect x="60.0" y="1154.3" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="69.0" y="1171.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× No Sponsor Script</text>
+<text x="69.0" y="1187.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
+  <tspan x="69.0" dy="0">Says 'align 3 lines' without</tspan>
+  <tspan x="69.0" dy="14.8">exact wording</tspan>
+</text>
+<rect x="256.0" y="1154.3" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="265.0" y="1171.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× No Hidden Power Map</text>
+<text x="265.0" y="1187.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
+  <tspan x="265.0" dy="0">Misses informal veto-holders</tspan>
+  <tspan x="265.0" dy="14.8">off the org chart</tspan>
+</text>
+<rect x="60.0" y="1227.9" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="69.0" y="1245.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× No 60-Min Timebox</text>
+<text x="69.0" y="1260.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
+  <tspan x="69.0" dy="0">Flat tips, no stage-gated</tspan>
+  <tspan x="69.0" dy="14.8">anti-hijack flow</tspan>
+</text>
+<rect x="256.0" y="1227.9" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="265.0" y="1245.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× No 5 Hard Red Lines</text>
+<text x="265.0" y="1260.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
+  <tspan x="265.0" dy="0">No live pushback for</tspan>
+  <tspan x="265.0" dy="14.8">authority-free KPIs</tspan>
+</text>
+<rect x="60.0" y="1301.5" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="69.0" y="1319.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× No Edge-Case Variants</text>
+<text x="69.0" y="1334.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
+  <tspan x="69.0" dy="0">Zero adjustments for</tspan>
+  <tspan x="69.0" dy="14.8">external/no-sponsor/urgent</tspan>
+</text>
+<rect x="256.0" y="1301.5" width="186.0" height="65.6" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1"/><text x="265.0" y="1319.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#9F1239">× No Tension Trade-Offs</text>
+<text x="265.0" y="1334.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.9" font-weight="400" fill="#64748B" text-anchor="start">
+  <tspan x="265.0" dy="0">Blind to face-saving vs. harsh</tspan>
+  <tspan x="265.0" dy="14.8">escalation clash</tspan>
+</text>
+<rect x="494" y="176" width="678" height="1227.1" rx="14" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.4"/><path d="M 508 176 L 1158 176 Q 1172 176 1172 190 L 1172 224 L 494 224 L 494 190 Q 494 176 508 176 Z" fill="#EEF2FF"/><rect x="494" y="176" width="678" height="4" rx="2" fill="url(#afterBar)"/><line x1="494" y1="224" x2="1172" y2="224" stroke="#C7D2FE" stroke-width="1"/>
+<rect x="512.0" y="190.0" width="288" height="23" rx="11.5" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/><text x="656.0" y="205.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="middle">AFTER  ·  WITH WORKPLACE SUCCESS SKILL</text>
+<rect x="993.0" y="190.0" width="161" height="23" rx="11.5" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="1"/><text x="1073.5" y="205.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">18 SLICES · 8 CLASSICS</text>
+<rect x="512" y="238" width="642" height="98.5" rx="10" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/><rect x="512" y="238" width="4.5" height="98.5" rx="2" fill="#0284C7"/><text x="527" y="259" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0369A1">CORE REFRAME: AUTHORIZATION &amp; COMMITMENT SIGNING CEREMONY</text>
+<text x="527.0" y="278.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="400" fill="#0F172A" text-anchor="start">
+  <tspan x="527.0" dy="0">Dotted-line power comes from 3 sources only: sponsor backing + written consensus + tradable value.</tspan>
+  <tspan x="527.0" dy="17.5">Kickoff is the sole low-cost window to lock all three (10x harder afterward). The 48 hours pre-meeting</tspan>
+  <tspan x="527.0" dy="17.5">decide 70% of success.</tspan>
+</text>
+<rect x="512" y="349.5" width="642" height="318.6" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/><text x="526" y="371.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">1. BEFORE KICKOFF (48H PRE-WORK) — 5 MOVES TO CONFIRM, NOT DEBATE</text>
+<circle cx="534.0" cy="387.5" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="391.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">1</text>
+<text x="548.0" y="391.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.9" fill="#334155">
+  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">Formal + Informal Power Map: </tspan><tspan font-weight="400" fill="#334155">Identify functional managers + uncredited veto-holders; pull invisible</tspan>
+  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">deciders into public alignment pre-kickoff.</tspan>
+</text>
+<circle cx="534.0" cy="424.3" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="427.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">2</text>
+<text x="548.0" y="428.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.9" fill="#334155">
+  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">Lock 3 Sponsor Commitments Privately: </tspan><tspan font-weight="400" fill="#334155">Priority arbiter, scheduling/escalation rights &amp; exact opening</tspan>
+  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">lines confirmed before walking in:</tspan>
+</text>
+<rect x="546" y="455.1" width="594" height="86.6" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/><rect x="546" y="455.1" width="3.5" height="86.6" rx="1.5" fill="#2563EB"/><text x="558" y="471.1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#2563EB">READY-TO-USE SPONSOR PRE-LOCK SCRIPT</text>
+<text x="558.0" y="488.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.4" font-weight="500" fill="#1E3A8A" text-anchor="start">
+  <tspan x="558.0" dy="0">"Boss, I'll own this outcome by name. I need 3 things: state publicly that this outranks default backlogs &amp;</tspan>
+  <tspan x="558.0" dy="16.2">you arbitrate conflicts; grant scheduling/escalation rights; hold me to Review Y if Metric X misses in 3</tspan>
+  <tspan x="558.0" dy="16.2">months. Lock those 3, I own execution."</tspan>
+</text>
+<circle cx="534.0" cy="559.7" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="563.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">3</text>
+<text x="548.0" y="563.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.9" fill="#334155">
+  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">3-5 Pre-Wire 1-on-1s: </tspan><tspan font-weight="400" fill="#334155">Run 4-Box Incentive Audit (KPI/Fear/Cost/Boss) + share 70% draft with 2-3</tspan>
+  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">[TBD by Name] slots -&gt; critics become co-authors.</tspan>
+</text>
+<circle cx="534.0" cy="596.5" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="600.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">4</text>
+<text x="548.0" y="600.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.9" fill="#334155">
+  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">Single-Outcome Invite: </tspan><tspan font-weight="400" fill="#334155">Put one terminal output on the invite: lock V1 Scope + Single Owner per module</tspan>
+  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">+ Milestone 1 date.</tspan>
+</text>
+<circle cx="534.0" cy="633.3" r="8" fill="#2563EB" opacity="0.14"/><text x="534.0" y="636.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="middle">5</text>
+<text x="548.0" y="637.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.9" fill="#334155">
+  <tspan x="548.0" dy="0" font-weight="700" fill="#0F172A">3-Point Failure Pre-Mortem: </tspan><tspan font-weight="400" fill="#334155">Prep the 3 classic matrix killers (day-job squeeze, unowned handoffs,</tspan>
+  <tspan x="548.0" dy="16.8" font-weight="400" fill="#334155">metric drift) as a neutral Risk Register.</tspan>
+</text>
+<rect x="512" y="680.1" width="642" height="246.0" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/><text x="526" y="702.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">2. DURING KICKOFF — STRICT 60-MIN, 5-STAGE TIMEBOX (ZERO SKIPPING)</text>
+<rect x="526.0" y="714.1" width="116.4" height="132.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="526.0" y="714.1" width="116.4" height="20" rx="8" fill="#1D4ED8"/><rect x="526.0" y="726.1" width="116.4" height="8" fill="#1D4ED8"/><text x="584.2" y="727.9" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">0-8m</text><text x="533.0" y="750.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Sponsor Opens</text>
+<text x="533.0" y="766.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
+  <tspan x="533.0" dy="0">3 lines: why,</tspan>
+  <tspan x="533.0" dy="14.8">priority, conflict</tspan>
+  <tspan x="533.0" dy="14.8">arbiter (absent -&gt;</tspan>
+  <tspan x="533.0" dy="14.8">recap + written</tspan>
+  <tspan x="533.0" dy="14.8">sign-off)</tspan>
+</text>
+<rect x="650.4" y="714.1" width="116.4" height="132.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="650.4" y="714.1" width="116.4" height="20" rx="8" fill="#0284C7"/><rect x="650.4" y="726.1" width="116.4" height="8" fill="#0284C7"/><text x="708.6" y="727.9" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">8-20m</text><text x="657.4" y="750.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Goals Only</text>
+<text x="657.4" y="766.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
+  <tspan x="657.4" dy="0">1 verifiable metric</tspan>
+  <tspan x="657.4" dy="14.8">sentence; ban all</tspan>
+  <tspan x="657.4" dy="14.8">solution talk</tspan>
+</text>
+<rect x="774.8" y="714.1" width="116.4" height="132.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="774.8" y="714.1" width="116.4" height="20" rx="8" fill="#0D9488"/><rect x="774.8" y="726.1" width="116.4" height="8" fill="#0D9488"/><text x="833.0" y="727.9" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">20-35m</text><text x="781.8" y="750.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Risks &amp; Gaps</text>
+<text x="781.8" y="766.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
+  <tspan x="781.8" dy="0">Drop 3 pre-mortem</tspan>
+  <tspan x="781.8" dy="14.8">modes; park fixes</tspan>
+  <tspan x="781.8" dy="14.8">on whiteboard</tspan>
+</text>
+<rect x="899.2" y="714.1" width="116.4" height="132.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="899.2" y="714.1" width="116.4" height="20" rx="8" fill="#0F766E"/><rect x="899.2" y="726.1" width="116.4" height="8" fill="#0F766E"/><text x="957.4" y="727.9" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">35-50m</text><text x="906.2" y="750.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Single DRI Lock</text>
+<text x="906.2" y="766.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
+  <tspan x="906.2" dy="0">Ban 'A &amp; B jointly';</tspan>
+  <tspan x="906.2" dy="14.8">direct named ask</tspan>
+  <tspan x="906.2" dy="14.8">(@Alex, Thu 6PM)</tspan>
+</text>
+<rect x="1023.6" y="714.1" width="116.4" height="132.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><rect x="1023.6" y="714.1" width="116.4" height="20" rx="8" fill="#4338CA"/><rect x="1023.6" y="726.1" width="116.4" height="8" fill="#4338CA"/><text x="1081.8" y="727.9" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">50-60m</text><text x="1030.6" y="750.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Read-Back Lock</text>
+<text x="1030.6" y="766.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">
+  <tspan x="1030.6" dy="0">Owners restate</tspan>
+  <tspan x="1030.6" dy="14.8">DDL; note silent</tspan>
+  <tspan x="1030.6" dy="14.8">peers -&gt; 1:1 after</tspan>
+</text>
+<rect x="526" y="856.1" width="614" height="54.0" rx="7" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/><rect x="526" y="856.1" width="3.5" height="54.0" rx="1.5" fill="#D97706"/>
+<text x="538.0" y="874.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.4" font-weight="600" fill="#92400E" text-anchor="start">
+  <tspan x="538.0" dy="0">Cultural Trade-Off: Skip public ambush 'devil's advocate' (dotted-line + 1st meeting + hierarchy gets you</tspan>
+  <tspan x="538.0" dy="16.0">ejected first). Frame risks as Plan B contingencies.</tspan>
+</text>
+<rect x="512" y="938.1" width="340" height="209.0" rx="10" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/><text x="524" y="960.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">3A. 2-HOUR RECAP = REAL AUTHORITY (5 BLOCKS)</text>
+<circle cx="528.0" cy="973.9" r="2.7" fill="#0D9488"/>
+<text x="539.0" y="978.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">Scope &amp; Cuts: </tspan><tspan font-weight="400" fill="#334155">Locked decisions + explicit</tspan>
+  <tspan x="539.0" dy="16.2" font-weight="400" fill="#334155">Out-of-Scope list.</tspan>
+</text>
+<circle cx="528.0" cy="1008.1" r="2.7" fill="#0D9488"/>
+<text x="539.0" y="1012.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">Action Table: </tspan><tspan font-weight="400" fill="#334155">Deliverable | Single Owner | Criteria |</tspan>
+  <tspan x="539.0" dy="16.2" font-weight="400" fill="#334155">DDL.</tspan>
+</text>
+<circle cx="528.0" cy="1042.3" r="2.7" fill="#0D9488"/>
+<text x="539.0" y="1046.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">Open Ties: </tspan><tspan font-weight="400" fill="#334155">Unresolved conflicts + arbiter + decision</tspan>
+  <tspan x="539.0" dy="16.2" font-weight="400" fill="#334155">DDL.</tspan>
+</text>
+<circle cx="528.0" cy="1076.5" r="2.7" fill="#0D9488"/>
+<text x="539.0" y="1080.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">Opt-Out Clause: </tspan><tspan font-weight="400" fill="#334155">'No written objection by tomorrow</tspan>
+  <tspan x="539.0" dy="16.2" font-weight="400" fill="#334155">12PM = active.'</tspan>
+</text>
+<circle cx="528.0" cy="1110.7" r="2.7" fill="#0D9488"/>
+<text x="539.0" y="1114.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="539.0" dy="0" font-weight="700" fill="#0F172A">24h Escalation: </tspan><tspan font-weight="400" fill="#334155">Flag slip risk 24h prior tagging Lead</tspan>
+  <tspan x="539.0" dy="16.2" font-weight="400" fill="#334155">+ Exec X.</tspan>
+</text>
+<rect x="864" y="938.1" width="290" height="209.0" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/><text x="876" y="960.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1E40AF">3B. FIRST 30 DAYS — KEEP MOMENTUM</text>
+<circle cx="880.0" cy="973.9" r="2.7" fill="#2563EB"/>
+<text x="891.0" y="978.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="891.0" dy="0" font-weight="700" fill="#0F172A">Fixed Rhythm: </tspan><tspan font-weight="400" fill="#334155">Biweekly 30m sync + 1-page</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">RAG board + Issue Log (no ad-hoc chat</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">sprawl).</tspan>
+</text>
+<circle cx="880.0" cy="1028.3" r="2.7" fill="#2563EB"/>
+<text x="891.0" y="1032.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="891.0" dy="0" font-weight="700" fill="#0F172A">Guaranteed Win: </tspan><tspan font-weight="400" fill="#334155">Scope Milestone 1 tiny &amp;</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">visible within 2 weeks to prove 'this project</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">ships.'</tspan>
+</text>
+<circle cx="880.0" cy="1082.7" r="2.7" fill="#2563EB"/>
+<text x="891.0" y="1086.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="891.0" dy="0" font-weight="700" fill="#0F172A">Claim Credit: </tspan><tspan font-weight="400" fill="#334155">Write yourself as Project Lead</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">in charter &amp; weekly reports — not just 'the</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">team.'</tspan>
+</text>
+<rect x="512" y="1159.1" width="340" height="226.0" rx="10" fill="#FFF5F5" stroke="#FECACA" stroke-width="1"/><text x="524" y="1181.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">4A. 5 HARD RED LINES FOR DOTTED-LINE LEADS</text>
+<circle cx="532.0" cy="1197.1" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1200.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">1</text>
+<text x="546.0" y="1201.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.4" fill="#334155">
+  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">No Authority-Free Blame: </tspan><tspan font-weight="400" fill="#334155">Counter live: 'I accept the</tspan>
+  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">KPI — let's lock coordination rights, escalation &amp;</tspan>
+  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">backfill.'</tspan>
+</text>
+<circle cx="532.0" cy="1247.1" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1250.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">2</text>
+<text x="546.0" y="1251.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.4" fill="#334155">
+  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">Zero Dual Ownership: </tspan><tspan font-weight="400" fill="#334155">'A and B jointly own this'</tspan>
+  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">equals nobody owns it.</tspan>
+</text>
+<circle cx="532.0" cy="1281.1" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1284.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">3</text>
+<text x="546.0" y="1285.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.4" fill="#334155">
+  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">No 100% Finished Decree: </tspan><tspan font-weight="400" fill="#334155">Leave 30% co-creation or</tspan>
+  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">breed 'that's your project.'</tspan>
+</text>
+<circle cx="532.0" cy="1315.1" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1318.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">4</text>
+<text x="546.0" y="1319.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.4" fill="#334155">
+  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">Don't Spam @Sponsor: </tspan><tspan font-weight="400" fill="#334155">Nudge 1:1 first; escalate</tspan>
+  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">publicly only on red lines.</tspan>
+</text>
+<circle cx="532.0" cy="1349.1" r="8" fill="#DC2626" opacity="0.14"/><text x="532.0" y="1352.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="middle">5</text>
+<text x="546.0" y="1353.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.4" fill="#334155">
+  <tspan x="546.0" dy="0" font-weight="700" fill="#7F1D1D">Renew Sponsor Backing: </tspan><tspan font-weight="400" fill="#334155">Bring sponsor back at</tspan>
+  <tspan x="546.0" dy="16.0" font-weight="400" fill="#334155">Milestone 1 &amp; first slippage.</tspan>
+</text>
+<rect x="864" y="1159.1" width="290" height="226.0" rx="10" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/><text x="876" y="1181.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#3730A3">4B. 3 COMMON SCENARIO VARIATIONS</text>
+<circle cx="880.0" cy="1196.9" r="2.7" fill="#4F46E5"/>
+<text x="891.0" y="1201.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="891.0" dy="0" font-weight="700" fill="#312E81">External Clients: </tspan><tspan font-weight="400" fill="#334155">Confirm internal signer</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">upfront; put acceptance criteria &amp; written</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">change-control in recap.</tspan>
+</text>
+<circle cx="880.0" cy="1253.3" r="2.7" fill="#4F46E5"/>
+<text x="891.0" y="1257.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="891.0" dy="0" font-weight="700" fill="#312E81">No Sponsor: </tspan><tspan font-weight="400" fill="#334155">Downgrade to co-creation</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">workshop; win 2 small proof loops before</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">formal charter.</tspan>
+</text>
+<circle cx="880.0" cy="1309.7" r="2.7" fill="#4F46E5"/>
+<text x="891.0" y="1313.9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#334155">
+  <tspan x="891.0" dy="0" font-weight="700" fill="#312E81">Boss Urgent Push: </tspan><tspan font-weight="400" fill="#334155">Skip co-creation, but</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">immediately lock an explicit Cut List +</tspan>
+  <tspan x="891.0" dy="16.2" font-weight="400" fill="#334155">Stop-Loss floor.</tspan>
+</text>
+<rect x="28" y="1421.1" width="1144" height="257.0" rx="14" fill="url(#heroGrad)"/><text x="46" y="1448.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.0" font-weight="700" fill="#38BDF8">PRINCIPLES SYNTHESIZED &amp; TRADE-OFFS  ·  18 VERIFIED SLICES READ ACROSS 8 CLASSICS</text>
+<rect x="46.0" y="1461.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="57.0" y="1480.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Drucker · Effective Exec</text><text x="57.0" y="1498.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch1/2/7 · Outcome, cadence, soft dissent</text>
+<rect x="325.5" y="1461.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="336.5" y="1480.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Dalio · Principles</text><text x="336.5" y="1498.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">L2/W4,6,7,16 · 5-step, RP, governance</text>
+<rect x="605.0" y="1461.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="616.0" y="1480.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Cialdini · Influence</text><text x="616.0" y="1498.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch4/7 · Named ask, read-back, default</text>
+<rect x="884.5" y="1461.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="895.5" y="1480.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Naval · Almanack</text><text x="895.5" y="1498.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">1.4 · Real-name DRI + matched control</text>
+<rect x="46.0" y="1519.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="57.0" y="1538.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Carnegie · Win Friends</text><text x="57.0" y="1556.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch16/17 · 70/30 co-create, 4-box audit</text>
+<rect x="325.5" y="1519.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="336.5" y="1538.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Covey · 7 Habits</text><text x="336.5" y="1556.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch4/7 · 1-page DoD, dual-KPI Win/Win</text>
+<rect x="605.0" y="1519.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="616.0" y="1538.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Sandberg · Lean In</text><text x="616.0" y="1556.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">Ch2 · Main-table seat &amp; early voice</text>
+<rect x="884.5" y="1519.1" width="269.5" height="48" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/><text x="895.5" y="1538.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Clear / Mandino</text><text x="895.5" y="1556.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#94A3B8">AH Ch17 / GS Ch6 · 5-part pact &amp; 3x1</text>
+<rect x="46.0" y="1581.1" width="547.0" height="75.0" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1"/><rect x="46.0" y="1581.1" width="4" height="75.0" rx="2" fill="#F59E0B"/><text x="60.0" y="1602.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F59E0B">TENSION 1: Dalio Radical Truth vs. Carnegie Face-Saving</text>
+<text x="60.0" y="1621.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="400" fill="#E2E8F0" text-anchor="start">
+  <tspan x="60.0" dy="0">Dotted-line + 1st meeting + hierarchy -&gt; wrap Dalio's risk rigor inside Carnegie's</tspan>
+  <tspan x="60.0" dy="16.5">face-saving Plan B pre-mortem (no public ambush).</tspan>
+</text>
+<rect x="607.0" y="1581.1" width="547.0" height="75.0" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1"/><rect x="607.0" y="1581.1" width="4" height="75.0" rx="2" fill="#14B8A6"/><text x="621.0" y="1602.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#14B8A6">TENSION 2: Covey Co-Creation vs. Execution Speed</text>
+<text x="621.0" y="1621.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.6" font-weight="400" fill="#E2E8F0" text-anchor="start">
+  <tspan x="621.0" dy="0">Pre-meeting 1-on-1s cost upfront time, but decide whether peers back or sabotage you in the</tspan>
+  <tspan x="621.0" dy="16.5">room -&gt; kept non-negotiable.</tspan>
+</text>
+</svg>
