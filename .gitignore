@@ -1,0 +1,22 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Editor & temporary files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment & local secrets
+.env
+.env.*
